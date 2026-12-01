@@ -85,6 +85,7 @@ Hvis ingen timeverdi mottas, skal funksjonen returnere en feilmelding.
 ******************************************************************************/
 
 // Skriv koden for oppgave 3 her
+// gjort oppgave 3 hjemme
 
 /******************************************************************************
 4.
@@ -103,7 +104,23 @@ Eksempel 2: ["En", "To", "Tre", "Fire", "Fem", "Seks"] skal returnere
 
 // Skriv koden for oppgave 4 her
 
-/******************************************************************************
+const colors = ["Rød", "Grønn", "Blå", "Gul"];
+
+const toFarger = (colors) => {
+  return `${colors}`;
+};
+
+console.log(colors.slice(1, 3));
+
+const numbers = ["En", "To", "Tre", "Fire", "Fem", "Seks"];
+
+const fireTall = (numbers) => {
+  return `${numbers}`;
+};
+
+console.log(numbers.slice(1, 5));
+
+/*****************************************************************************
 5.
 
 Lag følgende funksjon:
@@ -123,6 +140,14 @@ Eksempel 3: "   vanskelig        " skal returnere "gøy".
 ******************************************************************************/
 
 // Skriv koden for oppgave 5 her
+
+const enText = "    Javascript er vanskelig     ";
+
+const bytteText = (enText) => {
+  return `${enText}`;
+};
+
+console.log(numbers.slice(1, 5));
 
 /******************************************************************************
 6.
@@ -148,11 +173,24 @@ Ekstra utfordring: Lag et nytt array som kun inkluderer elementer som inneholder
 ******************************************************************************/
 
 // Skriv koden for oppgave 6 her
+const items = ["Bok", "Penn", "Notatbok", "Viskelær", "Blyant", "Markør"];
 
+const Text = (items) => {
+  return `${items}`;
+};
+
+items.shift();
+console.log(items);
+const newItems = items.toSpliced(2, 1, "Linjal");
+console.log(newItems);
+console.log(items);
+items.splice(1, 2, "Markeringspenn");
+console.log(items);
+console.log(items.join(" | "));
 /******************************************************************************
 7.
 
-EKSTRA UTFORDRING #1:
+EKSTRA UTFORDRING #1:S
 
 Dette er ikke obligatorisk, kun for de som vil ha en ekstra utfordring.
 
